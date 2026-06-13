@@ -1,0 +1,158 @@
+<!doctype html>
+<html>
+<head>
+<title>Temperature Conversions</title>
+
+
+
+
+
+
+
+
+ <link rel="stylesheet" type="text/css" href="TemperaturesConversion.css">
+
+
+
+
+<script>
+//this will convert from Fahrenheit to celsius
+
+
+
+
+
+
+
+
+
+
+
+
+var far=function(){
+var farTemp=parseFloat(documnet.getElmetByID("far").value)}
+if(isNAN(fartemp)){
+    var output="this is not a valid entry";
+     output=output=fontcolor("red");
+     document.getElementById("kelHere").innerHTML=output;
+
+
+}
+
+
+else{
+    var answerFar=((5/9)*(farTemp-32));
+    answerFar=Math.round(answerFar);
+    
+    documnet.getElmetByID("farHere").innerHTML=answerFar +"&deg;"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//this will convert from Celsius to Fahrenheit 
+var cel=function(){
+ var celTemp=parseFloat(documnet.getElmetByID("cel").value)
+ if(isNAN(fartemp)){
+    var output="this is not a valid entry";
+     output=output=fontcolor("red");
+     document.getElementById("celHere").innerHTML=output;
+
+
+
+
+}
+
+
+else{
+    var answerCel=((9/5)*(celTemp+32));
+    answerCel=Math.round(answerCel);
+    
+    documnet.getElmetByID("farHere").innerHTML=answerCel +"&deg;"
+}
+}
+
+
+//this will convert from Kelvin to   Celsius
+var kel=function(){
+ var kelTemp=parseFloat(documnet.getElmetByID("kel").value)
+ if(isNAN(fartemp)){
+    var output="this is not a valid entry";
+     output=output=fontcolor("red");
+     document.getElementById("kelHere").innerHTML=output;
+
+
+
+
+}
+
+
+else{
+    var answerKel=((5/9)*(kelTemp+32));
+    answerKel=Math.round(answerKel);
+    
+    documnet.getElmetByID("farHere").innerHTML=answerKel +"&deg;"
+}
+}
+
+
+function temperatureConverter(valNum) {
+    valNum = parseFloat(valNum);
+    document.getElementById("outputCelcius").innerHTML=(valNum-32)/1.8;
+}
+
+
+
+
+
+
+</script>
+
+
+</head>
+<body>
+<p> 
+      
+        
+    
+    
+    
+
+
+
+
+<h1>Come Here to Convert Temperatures</h1>
+<p>Enter the Fahrenheit Temperature here <input  id="far"></p><button onclick="far()">Press Here</button>
+<p>Celcius=  <span id="celHere"> </span></p>
+
+
+
+
+<br>
+<hr>
+<p>Enter the Celsius Temperature here  <input  id="cel"></p></p><button onclick="cel()">Press Here</button>
+<p>Fahrenheit= <span id="celHere"> </span></p>
+
+
+
+
+<br>
+<hr>
+<p>Enter the Kelvin Temperature here  <input  id="kel"></p></p><button onclick="kel()">Press Here</button>
+<p>Celcius= <span id="kelHere"> </span></p>
+
+
+</body>
+</html>
+
+

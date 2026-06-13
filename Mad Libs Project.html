@@ -1,0 +1,100 @@
+<!doctype html>
+<html>
+<head>
+    <title>Mad Libs Project</title>
+    <!--css-->
+<link rel="stylesheet" type="text/css" href="madlibstyle.css">
+
+
+<script>
+
+
+    var promptFunction=function()
+     {
+      
+             //here are the questions
+                var word1=prompt("Give me a name");
+                //cool idea for blanks
+     if( word1===null || word1===""){
+       alert("fill in please ");
+                 word1=prompt("Give me a name");
+     } 
+     //question
+    var word2=prompt("Give me a verb");
+    //cool idea for blanks
+     if( word2===null || word2===""){
+     alert("fill in please ");
+                 word2=prompt("Give me a verb");
+                 
+     }
+ 
+     var word3=prompt("Give me an adjective")
+     if( word3===null || word3===""){
+     alert("fill in please ");
+                 word3=prompt("Give me an adjective ");
+ 
+     }
+ 
+     var word4=prompt("Give me a location ")
+     if( word4===null || word4===""){
+       alert("fill in please ");
+                 word4=prompt("Give me a location");
+     }
+ 
+     var word5=prompt("Give me a noun")
+     if( word5===null || word5===""){
+       alert("fill in please ");
+                 word5=prompt("Give me a noun");
+ 
+     }
+ 
+ 
+ 
+ //This is where the change color question will happen 
+ var word1color=word1.fontcolor('#39FF14');
+ var word2color=word2.fontcolor('#39FF14');
+ var word3color=word3.fontcolor('#39FF14');
+ var word4color=word4.fontcolor('#39FF14');
+ var word5color=word5.fontcolor('#39FF14');
+ 
+     
+ 
+ 
+ 
+  var image1= "<img src ='Castles.jpg' alt='Castle' ></img>";
+ 
+  var story = "<h1>Pina's Beginning</h1>" + image1+ "<p>Once upon a time there lived a princess her name was" + ' '+ word1color +"She was"+' ' + word2color+ "All she ever wanted to do was" +' '+ word2color+ "She made" +' '+ word3color +' '+ word5color+ "in order to get what she wanted. She worked day and night until  her hands turned" +' '+ word3color+ "Finally the" +' ' +word3color+ "day  she finally finished." +  "She" + word2color +  "to the door with what she had made and through a spell a" +'' +word5color+  "appeared which was exactly what she need to get ultimately what she wanted." +'' + word1color+ " went to"+ '' + word4color+ "and then ordered" +'' +word5color+ "for everyone  to celebrate.She then" +''+ word2color+ "and" +''+ word2color+  "the entire castle as another to celebrate.The end or is it.</p>";
+ document.getElementById('story').innerHTML= story;
+ document.getElementById('story').style.backgroundColor= "#00A36C";
+ document.getElementById('story').style.width="20000px";
+ 
+ 
+ 
+ 
+ 
+ 
+     }
+ </script>
+
+
+</head>
+<body>
+
+
+<h1>Mad Lib Story</h1>
+<p id="story">The Story of PINA</p>
+
+
+
+
+
+
+<button type="button" onclick ="promptFunction()"> Click Me!</button>
+
+
+
+
+
+
+</body>
+</html>
