@@ -1,0 +1,336 @@
+
+
+<!doctype html>
+<html>
+<head>
+<title>Final Student Averages</title>
+
+
+
+
+
+
+<!--https://texteditor.com/frames/-->
+
+
+
+
+
+
+
+
+<style>
+body{
+   
+  /* background-image: url("I-Sweets.gif") ;*/
+   background-color: lightcoral;
+   
+}
+
+
+
+
+
+
+
+
+</style>
+
+
+
+
+
+
+
+
+<!--https://www.google.com/url?sa=i&url=https%3A%2F%2Fcastromarina.info%2Fanime-desserts-gif&psig=AOvVaw158ZhyzJi2fzJhWaO9b3q2&ust=1686606410587000&source=images&cd=vfe&ved=0CA4QjhxqFwoTCLCWq9SYvP8CFQAAAAAdAAAAABAR-->
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" type="text/css" href="Final.css">
+<script>
+
+
+
+
+
+
+
+
+           
+            var Studnettype=["Smith","Jones", "Yi","Collins","Rodriguez", "Holte","Wilkins","Sullivan", "Johnson","Brown"];
+             //add number array
+             var StudentQuanity=[79,89,54,67,89,75,85,99,67,100,];
+             
+                //Loop
+            
+
+
+
+
+
+
+
+
+
+
+
+
+               // var sweetsStorage="0";
+               // for (var i=0; i< myFavoriteSweet.lenght;i ++){
+                    //sweetsStorage=sweetsStorage + myFavoriteSweet[i] ;
+         //   }
+        //document.getElementById('list').innerHTML=sweetsStorage;
+           
+
+
+
+
+
+
+
+
+    var studnetFunc= function() {
+        var txt="";
+for (var i=0; i< Studnettype.length; i++){
+txt+="<tr><td>" + Studnettype[i] +"</td><td>"+ StudentQuanity[i] + "</td></tr>" ;
+    }
+
+
+
+
+
+
+
+
+    document.getElementById("list").innerHTML=txt;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+var Studenttotal=function() {
+    var num=0;
+    for (j=0; j< StudentQuanity.length; j++){
+
+
+       
+
+
+
+
+    num=num+StudentQuanity[j]/StudentQuanity.length;
+
+
+   
+    }
+ alert("The class average is " + " " + num);
+    }
+
+
+
+
+
+
+    
+   
+var StudentPrompt= function(){
+    var question=prompt("Enter the student name");
+    var index=Studnettype.indexOf(question);
+    alert("Studnets grade is " +" " +StudentQuanity[index]   );
+
+
+
+
+
+
+
+
+}
+
+
+
+
+var studentsName= function() {
+     var question=prompt("what is your name ?");
+    
+   alert("Student infomation" +" "+  "Welcome" + " " + question + " "+"studnet average for the class")
+   image=document.getElementById()
+    }
+
+
+
+
+var changeImage=function(){
+    var image=document.getElementById('pic');
+    if(image.src.match("Bake1.jpg")){
+        image.src="Bake2.png";
+    }
+
+
+
+
+   
+ else{imag.src= "Bake1.jpg";
+   
+ }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+//not sure what is
+/*
+   var txt="";
+    for (var i=0; i< sweettype.length; i++){
+   
+     
+           
+    txt+="<tr><td>" + sweettype[i] +"</td><td>"+ sweetQuanity[i] + "</td></tr>" ;
+        }
+        document.getElementById("list").innerHTML=txt;
+   
+  */  
+
+
+
+
+
+
+
+
+   // var dulceFunc= function() {
+
+
+
+
+
+
+        </script>
+
+
+
+
+
+
+<!--<button onclick= "sweetsFunc()"> Sweets List </button>-->
+<!--<p>This is the string:</p>-->
+<!---- make a table here id CheeseArea1-->
+
+
+
+
+
+
+</head>
+
+
+<div class="myDiv">
+        <body onload="studentsName()">
+        
+                <button onclick= "studentsName()">Name</button>
+              
+               </div>
+
+
+
+
+
+
+
+
+<button onclick="document.getElementById('bakery').src='Bake1.jpg'">Turn on the light</button>
+
+
+<img id="bakery" src="Bake2.png" style="width:100px">
+
+
+<img id="bakery" src="Bake2.jpg" style="width:100px">
+
+
+<button onclick="document.getElementById('myImage').src='Bake2.png'">Turn off the light</button>
+
+
+
+
+
+
+<h1>𝕯𝖚𝖑𝖈𝖊 𝖉𝖊 𝖑𝖚𝖝 </h1>
+
+
+<div class="myDiv">
+<body onload="studnetFunc()">
+
+
+        <button onclick= "studnetFunc()"> 𝕊𝕨𝕖𝕖𝕥𝕤 𝕃𝕚𝕤𝕥</button>
+        <button onclick= "Studenttotal()"> 𝔻𝕦𝕝𝕔𝕖 𝕃𝕚𝕤𝕥</button>
+        <button onclick= "StudentPrompt()"> ℙ𝕣𝕠𝕞𝕡𝕥</button>
+        <button onclick= "changeImage()">𝖑𝖚𝖝 </button>
+       </div>
+
+
+       
+    <table style="width:30%">
+
+
+
+
+
+
+        <tr>
+            <td>🅃🅈🄿🄴</td>
+            <td>🅀🅄🄰🄽🄸🅃🅈</td>
+           
+          </tr>
+        <!--<thead>          
+         <tr>
+         <thead> <tr><th> Type</th> <th> quantity</th></tr></thead>
+        </tr>
+         </thead>-->
+    <tbody id="list"></tbody>
+    </table>
+
+
+    <h1>
+
+
+    </h1>
+
+
+    <!-- Check this website out for the sum  https://www.w3schools.com/java/showjava.asp?filename=demo_howto_add_two_numbers_scanner-->
+
+
+</body>
+</html>

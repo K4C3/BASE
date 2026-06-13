@@ -1,0 +1,141 @@
+<!doctype html>
+<html>
+<head>
+<title>Weathering Advice </title>
+<!--CSS page below-->
+<link rel="stylesheet" type="text/css" href="Weathering.css">
+<script>
+
+
+var promptFunction=function()
+
+
+
+
+
+
+{
+  //location 
+  //what is the weather today 
+  //what you should wear
+
+
+    //prompts go here
+
+
+var location = prompt ("Where are you located?", "write where you are located here");
+location=+location;
+if( location===null || location ===""){
+       alert("fill in please ");
+       location=prompt("write your location");
+       location=+location;
+}
+
+
+
+
+if( location==="Boston" && location==="New York" ){
+   alert(document.body.innerText="😀" );
+   //styleC="where cool shoes";
+   alert(styleC);
+}
+
+
+
+
+
+
+var weather = prompt ("What is temperature currently where you are located ?", "write the current temperature");
+
+
+
+
+weather=+weather;
+if( weather===null || weather ===""){
+       alert("fill in please ");
+      weather=prompt("write the current temperature");
+      weather=+weather;
+}
+
+
+var styleC= "Boots,sweater,scarf,gloves, fluffy hat";
+if( weather <40 || weather >  30){
+   alert("Brrr it's cold you need to keep warm" );
+   //styleC="where cool shoes";
+   alert(styleC);
+
+
+   
+}
+
+
+var styleH = "Tank top ,shorts,sandels,and glasses"
+
+
+ if( weather < 70 && weather > 50){ 
+   alert("It's hot you need to stay cool" );
+alert(styleH);
+}
+
+
+else { " if this shows you have an error" }
+
+
+
+
+
+
+//var styleC= prompt("What style should I go for  today ?", "write what style you are going for today here");
+
+
+//styleC=+styleC;
+//if( styleC===null || styleC ===""){
+      // alert("fill in please ");
+      // styleC=prompt("write the current temperature");
+      // styleC=+styleC;
+//}
+
+
+//if(weather )
+
+
+
+
+  //alert("You said you wanted cottagecore "+ color + ".")
+  //word2=prompt("Give me a verb");
+//var location = prompt ("Where are you located?", "write where you are located here");
+
+
+
+
+
+
+
+
+}
+
+
+
+
+</script>
+
+
+
+
+</head>
+<body>
+
+
+   
+    <img src ='Weathering.jiff' alt='Weathering' />  
+<h1>Need some help on what to do? <br> You have come to the right place </h1>
+<p>This site is designed to help you decide what to do today!!!</p>
+
+
+<button type="button" onclick ="promptFunction()"> Click Me!</button>
+
+
+</body>
+</html>
+
+

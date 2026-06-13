@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+ <!--css-->
+ <link rel="stylesheet" type="text/css" href="B-table.css">
+
+
+<title>B-Table</title>
+<script>
+
+
+
+
+    var BtableFunc= function() {
+       
+    var text = " ";
+       for(i =0; i<101;i+=5) {
+           
+           text=text+ "<tr><td>" + i +"</td></tr>";
+        }
+        document.getElementById("Btable").innerHTML=text;
+    
+    }
+        </script>
+</head>
+
+
+<body onload="BtableFunc()">
+    <table style="width:10%">
+        <thead>           
+            <tr><th>This is a B-Table</th></tr> 
+        </thead>
+    <tbody id="Btable"></tbody>
+    </table>
+</body>
+</html>
